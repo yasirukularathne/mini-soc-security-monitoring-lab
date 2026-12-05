@@ -477,4 +477,24 @@ This project is intended for educational purposes and authorised security monito
 Synthetic incidents are used to validate detection logic. They must not be represented as real security incidents.
 
 
+## Project Evidence
+
+### 1. Windows Security Event Analysis
+
+Real Windows Security Event Log analysis.
+
+[View Detection Analysis](screenshots/detection-analysis.txt)
+
+### 2. Incident Detection and Reporting
+
+Simulated brute-force detection and successful-login correlation scenarios.
+
+[View Incident Reports](screenshots/incident-detection.txt)
+
+### 3. Automated Testing
+
+10 automated unit tests covering detection rules and edge cases.
+
+[View Test Results](screenshots/test-results.txt)
+
 
